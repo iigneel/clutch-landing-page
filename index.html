@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clutch - Never Solo Queue Again</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050505;color:#fff;font-family:Inter,sans-serif}
+.container{width:min(1200px,92%);margin:auto}
+nav{padding:24px 0;border-bottom:1px solid #1a1a1a}
+nav .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Oswald,sans-serif;font-size:42px;font-weight:700}
+.logo span{color:#c7ff2f}
+.btn{background:#c7ff2f;color:#000;padding:16px 28px;text-decoration:none;font-weight:700;border-radius:4px}
+.hero{padding:100px 0}
+.tag{color:#c7ff2f;letter-spacing:3px;text-transform:uppercase}
+h1{font-family:Oswald,sans-serif;font-size:clamp(60px,10vw,140px);line-height:.9;margin:20px 0}
+.green{color:#c7ff2f}
+.sub{font-size:22px;color:#aaa;max-width:700px}
+.waitlist{margin-top:40px;display:flex;max-width:700px}
+.waitlist input{flex:1;padding:20px;background:#111;border:1px solid #222;color:white}
+.waitlist button{padding:20px 32px;border:none;background:#c7ff2f;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.card{border:1px solid #1f1f1f;padding:25px;background:#090909}
+.card h3{font-size:42px;font-family:Oswald,sans-serif}
+section{padding:90px 0}
+.section-title{font-family:Oswald,sans-serif;font-size:72px;line-height:1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+.feature{padding:30px;border:1px solid #1d1d1d}
+.feature h4{font-size:30px;font-family:Oswald,sans-serif;margin-bottom:10px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.bad,.good{padding:30px}
+.bad{border:1px solid #7a2222}
+.good{border:1px solid #2f6e17}
+ul{padding-left:20px}
+li{margin:12px 0}
+.mockup{background:#0c0c0c;border:1px solid #222;padding:25px;margin-top:30px}
+.footer{text-align:center;padding:70px 0;border-top:1px solid #1a1a1a}
+@media(max-width:768px){
+.grid,.stats,.compare{grid-template-columns:1fr}
+h1{font-size:70px}
+.section-title{font-size:48px}
+.waitlist{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container wrap">
+<div class="logo">CLUTCH <span>.</span></div>
+<a class="btn" href="#waitlist">GET EARLY ACCESS</a>
+</div>
+</nav>
+
+<div class="container hero">
+<div class="tag">Gamer Matchmaking • India</div>
+<h1>NEVER SOLO<br><span class="green">QUEUE</span><br>AGAIN.</h1>
+<p class="sub">
+Find teammates who actually match your rank, playstyle, language, and goals.
+No Discord chaos. No Reddit searching. Just great teammates.
+</p>
+
+<div class="waitlist" id="waitlist">
+<input placeholder="Enter your email">
+<button>JOIN WAITLIST</button>
+</div>
+
+<div class="stats">
+<div class="card"><h3>8K+</h3><p>Gamers Waiting</p></div>
+<div class="card"><h3>3</h3><p>Games At Launch</p></div>
+<div class="card"><h3>94%</h3><p>Match Success Rate</p></div>
+</div>
+</div>
+
+<section>
+<div class="container">
+<h2 class="section-title">WHY CLUTCH?</h2>
+
+<div class="compare">
+<div class="bad">
+<h3>Discord / Reddit</h3>
+<ul>
+<li>Thousands of messages</li>
+<li>Wrong rank teammates</li>
+<li>Offline players</li>
+<li>No compatibility matching</li>
+<li>Toxic squad experience</li>
+</ul>
+</div>
+
+<div class="good">
+<h3>Clutch</h3>
+<ul>
+<li>Players near your rank</li>
+<li>Online right now</li>
+<li>Language matching</li>
+<li>Playstyle compatibility</li>
+<li>Reputation-based squads</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">THREE MOVES.<br>ONE SQUAD.</h2>
+
+<div class="grid">
+<div class="feature">
+<h4>01 SET PROFILE</h4>
+<p>Select game, rank, language and playstyle.</p>
+</div>
+
+<div class="feature">
+<h4>02 GET MATCHED</h4>
+<p>Find players who fit your squad instantly.</p>
+</div>
+
+<div class="feature">
+<h4>03 PLAY & CLIMB</h4>
+<p>Build reputation and rank up together.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">MATCHED BY <span class="green">SKILL</span>.<br>NOT LUCK.</h2>
+
+<div class="mockup">
+<h3>Example Match</h3><br>
+Player: SNIPENATION<br>
+Game: BGMI<br>
+Rank: Conqueror<br>
+Language: Hindi / English<br>
+Style: Aggressive<br>
+Status: Online Now
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">THE FUTURE OF<br><span class="green">GAMING IDENTITY</span></h2>
+<p class="sub">
+Clutch isn't just matchmaking. Build your gamer profile, reputation,
+squad history, achievements and trusted network.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">READY TO PLAY <span class="green">BETTER?</span></h2>
+<div class="waitlist">
+<input placeholder="your@email.com">
+<button>SECURE MY SPOT</button>
+</div>
+</div>
+</section>
+
+<div class="footer">
+<div class="logo">CLUTCH <span>.</span></div>
+<p>Find teammates. Build squads. Win together.</p>
+</div>
+
+</body>
+</html>

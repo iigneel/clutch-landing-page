@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Clutch — Privacy Policy & Terms</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#08080A;
+  --surface:#0F0F12;
+  --surface2:#161619;
+  --border:#222227;
+  --accent:#C8FF3E;
+  --text:#EEECEA;
+  --muted:#7A7A84;
+  --muted2:#4A4A52;
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--text);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.2rem 4rem;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+  background:rgba(8,8,10,0.95);
+  backdrop-filter:blur(16px);
+}
+.logo{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:1.7rem;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--text);text-decoration:none;
+}
+.logo span{color:var(--accent)}
+.back-btn{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:0.78rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;
+  color:var(--muted);background:none;border:1px solid var(--border);
+  padding:0.55rem 1.3rem;cursor:pointer;border-radius:2px;
+  text-decoration:none;transition:color 0.2s,border-color 0.2s;
+}
+.back-btn:hover{color:var(--text);border-color:var(--muted2)}
+
+/* TABS */
+.tabs-wrap{
+  margin-top:65px;
+  display:flex;
+  border-bottom:1px solid var(--border);
+  background:var(--surface);
+  padding:0 4rem;
+  position:sticky;top:65px;z-index:100;
+}
+.tab{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:0.8rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;
+  color:var(--muted);padding:1.1rem 0;margin-right:2.5rem;
+  border-bottom:2px solid transparent;cursor:pointer;
+  transition:color 0.2s,border-color 0.2s;
+  background:none;border-left:none;border-right:none;border-top:none;
+}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--accent);border-bottom:2px solid var(--accent)}
+
+/* CONTENT */
+.page{display:none;padding:5rem 4rem 8rem;max-width:860px}
+.page.active{display:block}
+
+.page-hero{margin-bottom:4rem}
+.page-eyebrow{
+  font-size:0.68rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:1rem;
+  display:flex;align-items:center;gap:0.6rem;
+}
+.page-eyebrow::before{content:'';width:20px;height:1px;background:var(--accent)}
+.page-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(3rem,6vw,5rem);font-weight:900;
+  text-transform:uppercase;line-height:0.9;letter-spacing:-0.01em;
+  margin-bottom:1rem;
+}
+.page-date{font-size:0.75rem;color:var(--muted2);letter-spacing:0.1em}
+
+/* DOC STYLES */
+.doc-section{margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border)}
+.doc-section:last-child{border-bottom:none}
+.doc-section h2{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:1.5rem;font-weight:800;text-transform:uppercase;
+  letter-spacing:0.06em;margin-bottom:1rem;color:var(--text);
+  display:flex;align-items:center;gap:0.75rem;
+}
+.doc-section h2::before{
+  content:'';display:inline-block;
+  width:3px;height:1.2rem;background:var(--accent);flex-shrink:0;
+}
+.doc-section p{
+  font-size:0.9rem;color:var(--muted);line-height:1.85;margin-bottom:1rem;
+}
+.doc-section p:last-child{margin-bottom:0}
+.doc-section ul{
+  list-style:none;padding:0;margin:0.5rem 0 1rem;
+}
+.doc-section ul li{
+  font-size:0.88rem;color:var(--muted);line-height:1.8;
+  padding:0.3rem 0 0.3rem 1.2rem;
+  position:relative;
+}
+.doc-section ul li::before{
+  content:'—';position:absolute;left:0;color:var(--accent);font-size:0.7rem;top:0.45rem;
+}
+.highlight-box{
+  background:var(--surface2);border:1px solid var(--border);
+  border-left:3px solid var(--accent);
+  padding:1.2rem 1.5rem;border-radius:2px;
+  font-size:0.85rem;color:var(--muted);line-height:1.8;
+  margin:1.2rem 0;
+}
+.highlight-box strong{color:var(--text)}
+.contact-block{
+  background:var(--surface);border:1px solid var(--border);
+  padding:1.5rem 2rem;border-radius:2px;margin-top:1rem;
+}
+.contact-block p{font-size:0.85rem;color:var(--muted);margin:0.2rem 0}
+.contact-block p strong{color:var(--text);font-weight:500}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--border);padding:1.5rem 4rem;
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--black);
+}
+.f-logo{font-family:'Barlow Condensed',sans-serif;font-size:1rem;font-weight:900;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted2)}
+.f-logo span{color:var(--accent)}
+.f-copy{font-size:0.68rem;color:var(--muted2);letter-spacing:0.08em}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Clutch<span>.</span></a>
+  <a class="back-btn" href="index.html">← Back to Home</a>
+</nav>
+
+<!-- TABS -->
+<div class="tabs-wrap">
+  <button class="tab active" onclick="showTab('privacy')">Privacy Policy</button>
+  <button class="tab" onclick="showTab('terms')">Terms & Conditions</button>
+</div>
+
+<!-- PRIVACY POLICY -->
+<div class="page active" id="privacy">
+  <div class="page-hero">
+    <div class="page-eyebrow">Legal</div>
+    <div class="page-title">Privacy<br>Policy.</div>
+    <div class="page-date">Last updated: 24 May 2026</div>
+  </div>
+
+  <div class="doc-section">
+    <h2>Who We Are</h2>
+    <p>Clutch is a gamer matchmaking platform that connects players based on game, rank, and availability. This Privacy Policy explains how we collect, use, and protect your personal data when you use our waitlist, website, or app.</p>
+    <div class="highlight-box"><strong>Short version:</strong> We only collect what we need. We don't sell your data. Ever.</div>
+  </div>
+
+  <div class="doc-section">
+    <h2>What We Collect</h2>
+    <p>When you join our waitlist or sign up, we may collect:</p>
+    <ul>
+      <li>Your email address</li>
+      <li>Your gaming username or ID (if provided)</li>
+      <li>Your game preferences and rank (if provided)</li>
+      <li>Device and browser information for analytics</li>
+      <li>IP address and general location (country/city level)</li>
+    </ul>
+    <p>We do not collect sensitive personal information such as payment details, government IDs, or precise location data at this stage.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>How We Use Your Data</h2>
+    <p>We use the information we collect to:</p>
+    <ul>
+      <li>Send you updates about Clutch's launch and early access</li>
+      <li>Match you with compatible players on the platform</li>
+      <li>Improve our matching algorithm and user experience</li>
+      <li>Send product announcements and feature updates</li>
+      <li>Respond to your questions or support requests</li>
+    </ul>
+    <p>We will never send you spam or sell your email to third parties. You can unsubscribe from our emails at any time.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Data Storage & Security</h2>
+    <p>Your data is stored securely using industry-standard encryption. We use trusted third-party services (such as email platforms and cloud providers) that comply with GDPR and relevant data protection laws.</p>
+    <p>We retain your data only for as long as necessary to provide our service. If you request deletion of your data, we will remove it within 30 days.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Third-Party Services</h2>
+    <p>We may use the following third-party services to operate Clutch:</p>
+    <ul>
+      <li>Email delivery platforms (e.g. Mailchimp, Brevo)</li>
+      <li>Analytics tools (e.g. Google Analytics)</li>
+      <li>Cloud hosting providers</li>
+    </ul>
+    <p>These services have their own privacy policies. We only share the minimum data required for them to function.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your data at any time</li>
+      <li>Opt out of marketing communications</li>
+      <li>Lodge a complaint with your local data protection authority</li>
+    </ul>
+  </div>
+
+  <div class="doc-section">
+    <h2>Cookies</h2>
+    <p>Our website uses minimal cookies for analytics and performance. We do not use advertising or tracking cookies. You can disable cookies in your browser settings at any time without affecting your ability to use the site.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Contact Us</h2>
+    <p>For any privacy-related questions or data requests, reach out to us:</p>
+    <div class="contact-block">
+      <p><strong>App:</strong> Clutch</p>
+      <p><strong>Email:</strong> privacy@clutchapp.in</p>
+      <p><strong>Location:</strong> India</p>
+    </div>
+  </div>
+</div>
+
+<!-- TERMS & CONDITIONS -->
+<div class="page" id="terms">
+  <div class="page-hero">
+    <div class="page-eyebrow">Legal</div>
+    <div class="page-title">Terms &<br>Conditions.</div>
+    <div class="page-date">Last updated: 24 May 2026</div>
+  </div>
+
+  <div class="doc-section">
+    <h2>Acceptance of Terms</h2>
+    <p>By accessing or using Clutch — including joining the waitlist, using the website, or using the app — you agree to be bound by these Terms and Conditions. If you do not agree, please do not use our services.</p>
+    <div class="highlight-box"><strong>Short version:</strong> Use Clutch fairly, don't be toxic, don't abuse the platform.</div>
+  </div>
+
+  <div class="doc-section">
+    <h2>Who Can Use Clutch</h2>
+    <p>You must be at least 13 years old to use Clutch. By using our platform, you confirm that you meet this age requirement. If you are under 18, you should have parental or guardian consent.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Your Account</h2>
+    <p>When you create an account on Clutch, you are responsible for:</p>
+    <ul>
+      <li>Keeping your login credentials secure</li>
+      <li>All activity that occurs under your account</li>
+      <li>Providing accurate information including your game rank</li>
+      <li>Notifying us immediately of any unauthorized use</li>
+    </ul>
+    <p>We reserve the right to suspend or terminate accounts that violate these terms.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Acceptable Use</h2>
+    <p>You agree not to use Clutch to:</p>
+    <ul>
+      <li>Harass, bully, or threaten other users</li>
+      <li>Share false rank or game information to manipulate matches</li>
+      <li>Spam other players with unsolicited messages</li>
+      <li>Attempt to hack, scrape, or reverse-engineer the platform</li>
+      <li>Impersonate another person or entity</li>
+      <li>Post hate speech, discriminatory, or illegal content</li>
+    </ul>
+    <p>Violation of these rules may result in immediate account suspension or permanent ban.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Third-Party Games & Content</h2>
+    <p>Clutch references game titles including BGMI, Free Fire, and Mobile Legends: Bang Bang. These games and their assets are the property of their respective owners — Krafton, Garena, and Moonton. Clutch is an independent platform and is not affiliated with, endorsed by, or officially connected to any of these companies.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Waitlist</h2>
+    <p>By joining the Clutch waitlist, you agree to receive launch-related emails from us. Joining the waitlist does not guarantee early access or any specific position in the queue. We will do our best to prioritize early sign-ups.</p>
+    <p>You can unsubscribe from waitlist emails at any time by clicking the unsubscribe link in any email we send.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Intellectual Property</h2>
+    <p>All content on the Clutch website and app — including the name, logo, design, and copy — is owned by Clutch and protected by applicable intellectual property laws. You may not copy, reproduce, or distribute our content without written permission.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Disclaimer</h2>
+    <p>Clutch is currently in pre-launch. The platform is provided "as is" without warranties of any kind. We do not guarantee uninterrupted service, specific match quality, or any particular outcome from using the platform.</p>
+    <p>We are not responsible for any disputes, losses, or damages arising from interactions between users on the platform.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Changes to These Terms</h2>
+    <p>We may update these Terms and Conditions as Clutch grows. When we make significant changes, we will notify users via email or a prominent notice on the site. Continued use of Clutch after changes means you accept the updated terms.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Governing Law</h2>
+    <p>These terms are governed by the laws of India. Any disputes arising from use of Clutch will be subject to the jurisdiction of Indian courts.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Contact Us</h2>
+    <p>For any questions about these terms, contact us at:</p>
+    <div class="contact-block">
+      <p><strong>App:</strong> Clutch</p>
+      <p><strong>Email:</strong> legal@clutchapp.in</p>
+      <p><strong>Location:</strong> India</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="f-logo">Clutch<span>.</span></div>
+  <div class="f-copy">© 2026 Clutch. All rights reserved.</div>
+</footer>
+
+<script>
+function showTab(tab) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(tab).classList.add('active');
+  event.target.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+</script>
+</body>
+</html>
